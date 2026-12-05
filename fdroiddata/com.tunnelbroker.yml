@@ -15,7 +15,7 @@ Repo: https://github.com/CaesarRulezzz/TunnelBroker
 Builds:
   - versionName: 1.0.4
     versionCode: 5
-    commit: f0e703daa862b061d396feb6546a354020c3db1f5e8ddc5dde76da4cda02e5f5
+    commit: be828c4fb5b4d7ec4f7fdee75bfda8e508cfeff2
     gradle:
       - yes
     output: app/build/outputs/apk/release/app-release-unsigned.apk

@@ -22,3 +22,6 @@ docs/plans/
 
 # gradle user home на этой машине (~/.gradle read-only)
 .gradle-home/
+
+# настройки редактора, не проект
+.vscode/
